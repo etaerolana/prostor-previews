@@ -1,0 +1,298 @@
+{
+  "$description": "ПРОСТОР. Рабочая дизайн-система 15. Пять точек, две модели навигации, редакционная сетка. Проверено 05.11.2026.",
+  "color": {
+    "brand": {
+      "$type": "color",
+      "$value": "#FA001E"
+    },
+    "deep": {
+      "$type": "color",
+      "$value": "#BD0000"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#0F0F0F"
+    },
+    "paper": {
+      "$type": "color",
+      "$value": "#E9EBEF"
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#FFFFFF"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#FF737D",
+      "$description": "Только графические акценты и линии; не фон формы с чёрным текстом."
+    },
+    "mapDark": {
+      "$type": "color",
+      "$value": "#515D6D",
+      "$description": "Материал тёмной плоскости карты."
+    },
+    "mapMid": {
+      "$type": "color",
+      "$value": "#9BA6B6"
+    },
+    "mapLight": {
+      "$type": "color",
+      "$value": "#CBD0D9"
+    },
+    "charcoal": {
+      "$type": "color",
+      "$value": "#1A1A1A",
+      "$description": "Тёмно-серый из исходного прототипа верстальщика."
+    },
+    "aiViolet": {
+      "$type": "color",
+      "$value": "#6A00FF",
+      "$description": "Только частицы перехода AI. Вместе с aiMint до 18% фронта."
+    },
+    "aiMint": {
+      "$type": "color",
+      "$value": "#00F2D4",
+      "$description": "Только частицы перехода AI."
+    }
+  },
+  "font": {
+    "display": {
+      "$type": "fontFamily",
+      "$value": "Steelfish, sans-serif",
+      "$description": "Заголовки, цифры, пояснения карты, финальное слово."
+    },
+    "body": {
+      "$type": "fontFamily",
+      "$value": "Onest, sans-serif",
+      "$description": "Актуальное семейство в прототипе верстальщика; Roboto Flex пока не возвращаем."
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": "'JetBrains Mono', monospace",
+      "$description": "Номера, небольшие подписи маршрута, техническая навигация и кнопки."
+    }
+  },
+  "type": {
+    "meta": {
+      "$type": "dimension",
+      "$value": "11px"
+    },
+    "small": {
+      "$type": "dimension",
+      "$value": "13px"
+    },
+    "label": {
+      "$type": "dimension",
+      "$value": "14px"
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "lead": {
+      "$type": "dimension",
+      "$value": "clamp(18px, 1.5vw, 22px)"
+    },
+    "subhead": {
+      "$type": "dimension",
+      "$value": "clamp(28px, 3vw, 40px)"
+    },
+    "card": {
+      "$type": "dimension",
+      "$value": "clamp(38px, 4vw, 56px)"
+    },
+    "section": {
+      "$type": "dimension",
+      "$value": "clamp(48px, 6.2vw, 88px)"
+    },
+    "metric": {
+      "$type": "dimension",
+      "$value": "clamp(108px, 14vw, 220px)"
+    },
+    "caseMetric": {
+      "$type": "dimension",
+      "$value": "clamp(64px, 6vw, 88px)",
+      "$description": "Одинаковая шкала метрик всех шести кейсов."
+    },
+    "person": {
+      "$type": "dimension",
+      "$value": "clamp(24px, 1.8vw, 28px)",
+      "$description": "Компактная подпись полароида; одинаковая для всех имён А и Б."
+    }
+  },
+  "space": {
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "20": {
+      "$type": "dimension",
+      "$value": "80px"
+    },
+    "24": {
+      "$type": "dimension",
+      "$value": "96px"
+    }
+  },
+  "layout": {
+    "gutter": {
+      "$type": "dimension",
+      "$value": "clamp(20px, 2.6vw, 48px)"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "clamp(20px, 2.2vw, 32px)"
+    },
+    "header": {
+      "$type": "dimension",
+      "$value": "66px"
+    },
+    "field": {
+      "$type": "dimension",
+      "$value": "54px"
+    },
+    "section": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "modalField": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "modalFieldCompact": {
+      "$type": "dimension",
+      "$value": "44px"
+    },
+    "screenEnd": {
+      "$type": "dimension",
+      "$value": "72px",
+      "$description": "Внешнее поле до зоны возврата в карту."
+    }
+  },
+  "motion": {
+    "ease": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.22,
+        0.75,
+        0.15,
+        1
+      ]
+    },
+    "settle": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.16,
+        1,
+        0.3,
+        1
+      ]
+    },
+    "hover": {
+      "$type": "duration",
+      "$value": "650ms"
+    },
+    "word": {
+      "$type": "duration",
+      "$value": "650ms"
+    },
+    "modal": {
+      "$type": "duration",
+      "$value": "900ms"
+    },
+    "exit": {
+      "$type": "duration",
+      "$value": "1300ms"
+    },
+    "travel": {
+      "$type": "duration",
+      "$value": "1800ms"
+    },
+    "enter": {
+      "$type": "duration",
+      "$value": "1400ms"
+    },
+    "gatePause": {
+      "$type": "duration",
+      "$value": "750ms",
+      "$description": "Пауза перед новым жестом у возврата к карте; инерция не переключает раздел."
+    },
+    "pixelAssembly": {
+      "$type": "duration",
+      "$value": "1550ms",
+      "$description": "Конечная сборка маски букв квадратными ячейками."
+    },
+    "dissolveRadius": {
+      "$type": "dimension",
+      "$value": "112px"
+    },
+    "dissolveSpread": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "dissolveCell": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "dissolveResponse": {
+      "$type": "number",
+      "$value": 8
+    },
+    "dissolveWordCell": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Более мелкая фракция финального слова ПРОСТОР"
+    },
+    "dissolveWordRadius": {
+      "$type": "dimension",
+      "$value": "140px",
+      "$description": "Расширенная локальная область распада финального слова"
+    }
+  },
+  "rules": {
+    "redSurfaceButton": "Чёрная кнопка, белый текст.",
+    "redButton": "Только белый текст. Фон #BD0000 для читаемости.",
+    "imageLanguage": "Контурный SVG-слепок → реалистичный материал с небольшим халфтоном. Ассеты отложены; случайных офисных фото нет.",
+    "map": "SVG. Три независимые плоскости. А: приближение и возврат. Б: вертикальная схема синхронно чтению. Левитация и фоновое облако автономны; локальное наведение расщепляет только край.",
+    "grid": "Пять точек маршрута. Кейсы: 3 × 2, один шаблон; на планшете два столбца, на телефоне один. Отступ между рядами 72 px.",
+    "expression": "Около 15% выразительных нарушений внутри устойчивой сетки: масштаб, фрагменты логотипа, один акцентный сдвиг, точечная типографика.",
+    "reducedMotion": "Убрать левитацию, рассеивание и длинные переходы, сохранить навигацию, чтение и исходную иерархию.",
+    "particles": "«20»: ячейка 6 px, локальный радиус 112 px. «ПРОСТОР»: ячейка 4 px, радиус 140 px. Небольшой разобранный участок в покое у каждой надписи в своём месте. Два кэшированных слоя, до 20 кадров/с; при наведении или касании пересчитываются только близкие ячейки. Вне экрана цикл остановлен. SVG-карта сохраняет векторную геометрию. Сборка снизу вверх. В покое фрагменты состыкованы без зазоров; небольшое смещение только у внешнего края."
+  }
+}
